@@ -1,5 +1,9 @@
 # news-image-20261206
 
+[![Competition](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![Rank](https://make.fun/badge/news-image-20261206/febry10/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![Reward](https://make.fun/badge/news-image-20261206/febry10/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 **The World on Sunday 6 December 2026.** One 1024×1024 newspaper front page
 summing up the day's world news in a single image: 16 stories from 13
 datelines across 5 continents.
